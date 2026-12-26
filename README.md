@@ -9,7 +9,15 @@ This repository holds only the files that make the game run. The game itself was
 
 ## Play
 
-The game must be served over HTTP. Browsers block local file loading from `file://`.
+### Offline: one file, no server
+
+Download **[FNaTI-offline.html](https://github.com/IordBeerus/Five-Nights-at-Treasure-Island-V1.2.2-Webport/releases/download/v1.2.2-offline/FNaTI-offline.html)** (298 MB) from the [Releases page](https://github.com/IordBeerus/Five-Nights-at-Treasure-Island-V1.2.2-Webport/releases/tag/v1.2.2-offline) and double-click it. The whole game is inside that one file. It needs no web server, no internet and no other files.
+
+Click the loading screen to switch to full screen.
+
+### Online: from this repository
+
+The files in this repository must be served over HTTP. Browsers block local file loading from `file://`.
 
 **Run it on your PC:**
 
@@ -68,5 +76,6 @@ You work the night shift as an intern at the old **Treasure Island** attraction.
 
 Notes:
 
+- The offline single file, `FNaTI-offline.html` (298 MB), is in [Releases](https://github.com/IordBeerus/Five-Nights-at-Treasure-Island-V1.2.2-Webport/releases/tag/v1.2.2-offline): it is bigger than GitHub's 100 MB file limit, so it is not in the repository files.
 - The images are WebP copies of the original PNG files (579 MB as PNG, about 90 MB as WebP).
 - The exported `0020.mp3` is broken. The runtime falls back to `0020.ogg` for that sound.
