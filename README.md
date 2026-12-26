@@ -5,6 +5,8 @@ It runs in a current web browser. No install is needed.
 
 This repository holds only the files that make the game run. The game itself was made by Radiance Team (original by AnArt1996).
 
+**Play online:** <https://iordbeerus.github.io/Five-Nights-at-Treasure-Island-V1.2.2-Webport/>
+
 ![Main menu](screenshots/main-menu.png)
 
 ## Play
@@ -31,7 +33,7 @@ The files in this repository must be served over HTTP. Browsers block local file
 
 4. Open <http://localhost:8000> in your browser.
 
-**Play it online with GitHub Pages:** open **Settings → Pages**, set **Source** to *Deploy from a branch*, choose branch `main` and folder `/ (root)`, then save. GitHub shows the link after a minute.
+**Play online (GitHub Pages):** <https://iordbeerus.github.io/Five-Nights-at-Treasure-Island-V1.2.2-Webport/> (this repository, branch `main`, root folder).
 
 The loading screen fills the window and shows the real load progress. Click the loading screen to switch to full screen (or press F11). The game keeps the 16:9 shape and scales to fit the window.
 
